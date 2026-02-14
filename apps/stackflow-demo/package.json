@@ -1,0 +1,26 @@
+{
+  "name": "stackflow-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 4102",
+    "build": "tsc && vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@poc/shared-ui": "workspace:*",
+    "@stackflow/core": "^1.11.1",
+    "@stackflow/plugin-history-sync": "^1.8.2",
+    "@stackflow/plugin-renderer-basic": "^1.8.2",
+    "@stackflow/react": "^1.11.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}
